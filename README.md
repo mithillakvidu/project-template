@@ -1,52 +1,15 @@
-\# Line Following Robot
+# Faculty of Engineering — Collaboration Hub
+University of Peradeniya
 
-\## Team
+This organization hosts collaborative projects and research 
+by students across all departments.
 
-| Name | Department | Role |
+## How to Participate
+1. Join our platform: [Notion Link]
+2. Join our Discord: [Discord Link]  
+3. Browse existing projects or create your own
 
-|------|-----------|------|
-
-| Mithil | Engineering |      |
-
-| Kawya  | Engineering |      |
-
-| Dileka | Engineering |      |
-
-| Nimesh | Engineering |      |
-
-| Thamidu| Engineering |      |
-
-| Yasindu| Engineering |      |
-
-&#x20;      
-
-\## Objective
-
-\[Describe your project objective]
-
-&#x20;      
-
-\## Description  
-
-\[Detailed description]
-
-&#x20;      
-
-\## Progress
-
-\- \[ ] Phase 1: ...
-
-\- \[ ] Phase 2: ...
-
-\- \[ ] Phase 3: ...
-
-&#x20;      
-
-\## Technologies / Tools
-
-
-
-\## Documentation
-
-See the /docs folder
-
+## Active Projects
+| Project | Team | Status |
+|---------|------|--------|
+| (will be updated) | | |<img width="1551" height="892" alt="image" src="https://github.com/user-attachments/assets/e18d4fd1-e00a-4a28-a0b2-73bfa9e24316" />
