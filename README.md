@@ -5,8 +5,8 @@ This organization hosts collaborative projects and research
 by students across all departments.
 
 ## How to Participate
-1. Join our platform: [Notion Link]
-2. Join our Discord: [Discord Link]  
+1. Join our platform: https://cultured-lettuce-1f3.notion.site/Home-FoE-Collaboration-Hub-32602c5afc5280ada88ad3238c23c8d7?source=copy_link
+2. Join our Discord: https://discord.gg/7zD9TTqy 
 3. Browse existing projects or create your own
 
 ## Active Projects
